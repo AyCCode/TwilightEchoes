@@ -1,8 +1,0 @@
-{
-  "required": true,
-  "minVersion": "0.8.5-GTNH",
-  "package": "com.ayccode.twilightechoes.mixins.early",
-  "refmap": "mixins.twilightechoes.refmap.json",
-  "target": "@env(DEFAULT)",
-  "compatibilityLevel": "JAVA_8"
-}
